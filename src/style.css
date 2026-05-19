@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #dbeafe, #fbcfe8);
+}
+
+.container {
+  text-align: center;
+  min-height: 100vh;
+}
+
+.navbar {
+  background: linear-gradient(to right, #2563eb, #ec4899);
+  padding: 18px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #ffe4f1;
+  transform: scale(1.1);
+}
+
+.content {
+  padding: 60px 20px;
+}
+
+.card {
+  background: white;
+  max-width: 700px;
+  margin: auto;
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+h1 {
+  font-size: 45px;
+  margin-bottom: 20px;
+  color: #2563eb;
+}
+
+span {
+  color: #ec4899;
+}
+
+p {
+  font-size: 20px;
+  color: #555;
+}
